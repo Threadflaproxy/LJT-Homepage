@@ -15,19 +15,19 @@ My research focuses on natural language processing and machine learning. My rese
 
 ## Academic Background
 
-- **Ph.D. in Computer Science** (2024–Present), Hong Kong University of Science and Technology
+- **Ph.D. in Computer Science** (2024-Present), Hong Kong University of Science and Technology
   - HKUST NLP Group; supervised by Professor Junxian He
-- **B.Eng.** (2020–2024), Shanghai Jiao Tong University
+- **B.Eng.** (2020-2024), Shanghai Jiao Tong University
   - Graduated in June 2024
   - Previously advised by Professor Junxian He during undergraduate studies
   - Received the Zhiyuan Honor Scholarship
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX (February 2025 – Present)
-- **Research Intern**, Tencent WXG (June 2024 – September 2024)
+- **Research Intern**, MINIMAX (February 2025 - Present)
+- **Research Intern**, Tencent WXG (June 2024 - September 2024)
   - Advisor: Zifei Shan
-- **Research Intern**, Shanghai AI Lab (June 2023 – December 2023)
+- **Research Intern**, Shanghai AI Lab (June 2023 - December 2023)
   - Advisor: Prof. Yu Cheng
 
 ## Publications
@@ -54,7 +54,7 @@ My research focuses on natural language processing and machine learning. My rese
 - Machine Learning
 - LLM Reasoning and Reinforcement Learning
 - Hallucination in Vision-Language Models (VLM)
-- LLM Truthfulness and Interpretability
+- LLM truthfulness and Interpretability
 
 ## Contact Information
 
